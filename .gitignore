@@ -1,0 +1,9 @@
+# Compiled C++ executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
